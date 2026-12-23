@@ -1,5 +1,8 @@
 # WhaleGirl–MaiBot Bridge
 
+> **仓库已合并归档**：本项目已合并至 **[Ts1ngyun/WhaleMaiNext](https://github.com/Ts1ngyun/WhaleMaiNext)**，后续更新与维护均在新仓库进行。
+> 本仓库原代码（`c476157`，面向 Whale Girl `4.0.8.1` / MaiBot `1.4.3` 的补丁式桥接）已完整保留在 `WhaleMaiNext` 的 [`legacy-bridge`](https://github.com/Ts1ngyun/WhaleMaiNext/tree/legacy-bridge) 分支，当前仓库设为只读归档以保持历史链接有效。
+
 Windows 上的鲸鲸微信前台桥接：**麦麦负责思考和模型调用，鲸鲸负责微信监听与发送。**
 
 这是从已有本地部署提取的独立源码仓库，不是两个上游项目的 Fork，也不包含它们的完整程序、运行时、模型或用户数据。**不是放进麦麦 plugins 文件夹就能独立运行的插件**：需要同时安装鲸鲸侧补丁、本地转发服务和麦麦插件。
